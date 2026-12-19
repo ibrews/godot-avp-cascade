@@ -14,17 +14,17 @@ The first publicly-documented Godot `RigidBody3D` physics scene rendering in imm
 
 [![Watch the Cascade Countdown trailer — 30 seconds, sound on](captures/trailer-poster.jpg)](captures/CascadeCountdown_trailer.mp4)
 
-*Click to play (30s, with sound — the game's procedural soundtrack). Pinch to grab &amp; move, real ↔ virtual hands, the immersion dissolve, two-hand scaling, and the high-score celebration. Scan the on-screen QR at the end to install free from TestFlight.*
+*Click to play (30s, with sound — the game's procedural soundtrack). Pinch to grab &amp; move, real ↔ virtual hands, the immersion dissolve, two-hand scaling, and the high-score celebration. The QR at the end points to the old TestFlight beta; the game is now free on the [App Store](https://apps.apple.com/us/app/cascade-countdown/id6775360118).*
 
 > 📖 **New to Godot or visionOS — or just want to see how this was built?** The **[project wiki](https://github.com/ibrews/godot-avp-cascade/wiki)** is a beginner-friendly (ELI5) walkthrough: Godot basics, the hand-tracking pickup, the live-synthesized audio, and the silent-failure gotchas. (This README is the full technical spec.)
 
 > 🧰 **Building your own Godot visionOS app?** The simulator dev tooling from this project — a one-command sim/device build switcher, simulator input, and hand-tracking — is extracted into **[godot-visionos-simulator-kit](https://github.com/ibrews/godot-visionos-simulator-kit)**. It pairs great with Cascade Countdown (that's where it came from) and drops cleanly into any Godot visionOS repo.
 
-## ▶️ Try it on Apple Vision Pro (TestFlight)
+## ▶️ Get it on Apple Vision Pro (App Store)
 
-**[Join the public beta → testflight.apple.com/join/bw1aeExJ](https://testflight.apple.com/join/bw1aeExJ)**
+**[Get Cascade Countdown on the App Store →](https://apps.apple.com/us/app/cascade-countdown/id6775360118)**
 
-No build required — install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app on your Vision Pro, open the link above, and tap **Install**. Then launch **Cascade Countdown** from your Home View and put the headset on. (The rest of this README is for developers who want to build from source.)
+No build required: open the link above on your Vision Pro (or search the App Store for **Cascade Countdown**) and tap **Get**. Then launch **Cascade Countdown** from your Home View and put the headset on. (The rest of this README is for developers who want to build from source.)
 
 ## ⚠️ Which Godot engine you need (read this first)
 
@@ -43,7 +43,7 @@ Hand tracking is an **engine capability, not a project setting** — no amount o
 
 Experimental WIP. Rendering rides on Apple's official visionOS contribution — [rsanchezsaez/godot](https://github.com/rsanchezsaez/godot)'s `apple/visionos-xr` branch (PR open, not yet merged upstream; Ricardo Sanchez-Saez, Apple visionOS team, is lead author — see the [PR thread](https://github.com/godotengine/godot/pull/109975)). **Hand tracking** rides on [Clancey's fork](https://github.com/Clancey/godot/tree/visionos_master_pr), which rebases hand-interaction support on top — see [Which Godot engine you need](#️-which-godot-engine-you-need-read-this-first) above.
 
-Verified working **2026-06-01** on Apple Vision Pro M2 (visionOS 26.5, RealityDevice14,1) using Xcode 26; hand-grab refined through **2026-06-02**. **Live on [TestFlight](https://testflight.apple.com/join/bw1aeExJ)** — build 8 (2026-06-12): player-set **3-letter leaderboard tag** (new YOUR TAG panel) + **top-20** board.
+Verified working **2026-06-01** on Apple Vision Pro M2 (visionOS 26.5, RealityDevice14,1) using Xcode 26; hand-grab refined through **2026-06-02**. **Now on the [App Store](https://apps.apple.com/us/app/cascade-countdown/id6775360118)**. TestFlight history: build 8 (2026-06-12): player-set **3-letter leaderboard tag** (new YOUR TAG panel) + **top-20** board.
 
 - 90 FPS locked, **zero variance across a 95-second sample** (19 × 5-second windows)
 - ~475 physics collisions / 95s
